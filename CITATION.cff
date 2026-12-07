@@ -1,0 +1,32 @@
+cff-version: 1.2.0
+message: >-
+  Si usás este trabajo, citalo con estos metadatos.
+  If you use this work, please cite it using these metadata.
+type: dataset
+title: "Trawl net model in Advanced Excel: FAO A-3 bottom trawl for 150-180 HP vessels in the Beagle Channel"
+abstract: >-
+  Spreadsheet model for the design, sizing and optimisation of an FAO A-3 bottom trawl for 150-180 HP vessels
+  in the Beagle Channel, with net plans for a standard and a modified codend.
+authors:
+  - family-names: Giamportone
+    given-names: Ariel Luján
+    orcid: "https://orcid.org/0009-0000-1607-9743"
+license: CC-BY-4.0
+repository-code: "https://github.com/arielgiamportone/Trawl_net_model_in_Advanced_Excel"
+url: "https://arielgiamportone.github.io/en/projects/trawlkit/"
+keywords:
+  - "fisheries engineering"
+  - "fishing gear"
+  - "trawl"
+  - "FAO A-3"
+  - "Beagle Channel"
+preferred-citation:
+  type: article
+  title: "Optimización y diseño avanzado de redes de arrastre"
+  authors:
+    - family-names: Giamportone
+      given-names: Ariel Luján
+      orcid: "https://orcid.org/0009-0000-1607-9743"
+  year: 2024
+  doi: "10.13140/RG.2.2.32069.26080"
+  notes: "Preprint (ResearchGate)"
